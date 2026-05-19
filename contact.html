@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Tay Slay Marketing</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Inter:wght@400;500;600;700;800&family=Pixelify+Sans:wght@500;700&family=Sora:wght@500;600;700;800&family=Tiny5&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="contact">
+    <canvas id="aero-canvas" aria-hidden="true"></canvas>
+    <div class="cursor-orb" aria-hidden="true"></div>
+    <div class="scanlines" aria-hidden="true"></div>
+    <header class="site-header">
+      <a class="brand-mark" href="index.html"><img src="assets/tay-slay-logo-full.png" alt="" /><span>Tay Slay Marketing</span></a>
+      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="case-studies.html">Work</a>
+        <a href="systems-strategy.html">How I Build</a>
+        <a href="about.html">About</a>
+        <a class="active" href="contact.html">Contact</a>
+      </nav>
+      <a class="nav-cta magnetic" href="contact.html">Let's Connect <span>+</span></a>
+    </header>
+    <main>
+      <section class="contact-layout">
+        <div class="contact-copy">
+          <p class="micro-label">Open channel</p>
+          <h1>Let's build the next story with strategy, style, and measurable momentum.</h1>
+          <p>For brand leadership, communications strategy, content systems, social growth, and campaign direction.</p>
+          <div class="contact-signal">
+            <span>Response mode</span>
+            <strong>Thoughtful, direct, ready to build</strong>
+            <a href="mailto:taylornyork98@gmail.com?cc=yorktaylor11@gmail.com">taylornyork98@gmail.com</a>
+            <small>CC: yorktaylor11@gmail.com</small>
+          </div>
+        </div>
+        <form class="contact-form" action="https://formsubmit.co/ajax/taylornyork98@gmail.com" method="post">
+          <input type="hidden" name="_subject" value="New Tay Slay Marketing signal" />
+          <input type="hidden" name="_cc" value="yorktaylor11@gmail.com" />
+          <input type="hidden" name="_captcha" value="false" />
+          <input type="hidden" name="_template" value="table" />
+          <label>
+            Name
+            <input name="name" type="text" autocomplete="name" placeholder="Your name" required />
+          </label>
+          <label>
+            Email
+            <input name="email" type="email" autocomplete="email" placeholder="you@example.com" required />
+          </label>
+          <label>
+            Project focus
+            <select name="focus">
+              <option>Marketing strategy</option>
+              <option>Brand storytelling</option>
+              <option>Content systems</option>
+              <option>Social growth</option>
+              <option>Campaign launch</option>
+            </select>
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="5" placeholder="Tell me what you are building toward." required></textarea>
+          </label>
+          <button class="button primary" type="submit">Send Signal</button>
+          <p class="form-status" role="status"></p>
+        </form>
+      </section>
+    </main>
+    <footer class="site-footer"><span>Tay Slay Marketing</span><a href="index.html">Return home</a></footer>
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,7 @@
+{
+  "name": "tay-slay-marketing",
+  "scripts": {
+    "start": "python3 -m http.server 5173 --bind 127.0.0.1",
+    "build": "node -e \"const fs=require('fs'); ['index.html','case-studies.html','systems-strategy.html','about.html','contact.html','styles.css','script.js'].forEach(f=>fs.accessSync(f)); console.log('Static site files verified');\""
+  }
+}
